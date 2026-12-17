@@ -1,0 +1,8 @@
+build/
+dist/
+test/
+thirdparty/
+*.exe
+*.dll
+*.zip
+*.o
